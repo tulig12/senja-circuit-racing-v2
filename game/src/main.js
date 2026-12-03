@@ -153,6 +153,8 @@ function main() {
   input.attach(canvas);
   const audio = createAudio();
   const world = createWorld(20261203);
+  // A read-only handle for automated play-testing (does nothing in play).
+  window.__senjaWorld = world;
 
   // Screenshot mode: ?shot=cover|hairpin|straight|finish&seed=N renders one
   // frozen frame of the real simulation and stops.
